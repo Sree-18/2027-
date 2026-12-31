@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10101c">
+<title>To You, With Love | Happy New Year 2027</title>
+<style>
+:root{--ink:#10101c;--cream:#fff7ee;--gold:#e9c58c;--rose:#e9a6a9;--muted:#c8bdc4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 0.6px,transparent .7px);background-size:31px 31px;z-index:0}
+main,footer{position:relative;z-index:1}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:54px 22px;position:relative;isolation:isolate;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,24,.45),rgba(12,12,24,.82)),url('images/our-first-smile.jpg') center 38%/cover;filter:saturate(.75);z-index:-2;transform:scale(1.03)}
+.hero:after{content:"";position:absolute;inset:12px;border:1px solid rgba(233,197,140,.35);pointer-events:none;z-index:-1}
+.eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(3.5rem,11vw,8rem);line-height:.9;font-weight:400;letter-spacing:-.055em;margin:24px 0 20px;text-shadow:0 4px 30px #0008}
+h1 em{color:var(--rose);font-weight:400}.hero p{font-size:clamp(1rem,2.4vw,1.25rem);color:#f5e9e5;max-width:520px;line-height:1.7;margin:0 auto 30px}
+.pill{display:inline-block;border:1px solid var(--gold);padding:13px 22px;border-radius:99px;color:var(--cream);font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:.25s}
+.pill:hover{background:var(--gold);color:var(--ink)}
+.scroll{position:absolute;bottom:30px;left:0;right:0;font:10px Arial,sans-serif;letter-spacing:.25em;color:#e8d8c9;text-transform:uppercase}
+section{padding:100px 22px;max-width:1080px;margin:auto}.intro{text-align:center;max-width:760px}.kicker{color:var(--rose);font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase}
+h2{font-size:clamp(2.4rem,6vw,4.5rem);font-weight:400;line-height:1.04;letter-spacing:-.04em;margin:18px 0 24px}
+.intro p,.letter p{font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.9;color:#d8cbd0}
+.gallery-head{text-align:center;margin-bottom:38px}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.photo{margin:0;position:relative;overflow:hidden;background:#242331;aspect-ratio:3/4;border-radius:3px}
+.photo:nth-child(even){transform:translateY(28px)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.photo:hover img{transform:scale(1.055)}
+.caption{font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-align:center;margin-top:14px}
+.memory-note{text-align:center;color:var(--muted);font-style:italic;margin:65px auto 0;font-size:1.15rem}
+.letter-wrap{background:linear-gradient(135deg,#201b2a,#171522);border:1px solid rgba(233,197,140,.28);padding:clamp(28px,6vw,70px);max-width:760px;margin:auto;text-align:center;position:relative}
+.letter-wrap:before{content:"✦";position:absolute;top:18px;left:22px;color:var(--gold);font-size:20px}.letter-wrap:after{content:"✦";position:absolute;bottom:18px;right:22px;color:var(--gold);font-size:20px}
+.letter{display:none;text-align:left;max-width:560px;margin:35px auto 0}.letter.show{display:block;animation:appear .8s ease}.letter p{font-size:1.08rem}.signature{font-style:italic;color:var(--rose)!important;font-size:1.4rem!important;margin-top:30px}
+.reveal{cursor:pointer;background:transparent;color:var(--cream);border:1px solid var(--gold);padding:15px 24px;border-radius:99px;font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.reveal:hover{background:var(--gold);color:var(--ink)}
+.closing{text-align:center;padding-top:30px;padding-bottom:110px}.closing h2{color:var(--rose)}.closing .year{font-size:clamp(4rem,14vw,9rem);color:var(--gold);line-height:1;margin:15px 0;letter-spacing:-.07em}
+footer{text-align:center;padding:22px;color:#928894;font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;border-top:1px solid #ffffff12}
+.heart{position:fixed;bottom:-30px;color:#e9a6a9;z-index:5;pointer-events:none;animation:float 6s linear forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:700px){section{padding:76px 20px}.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.photo:nth-child(even){transform:none}.gallery-head{margin-bottom:28px}.hero:after{inset:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little page made just for you</div>
+    <h1>Happy New<br><em>Year, love.</em></h1>
+    <p>Another year begins. And one of the loveliest parts of the last one was getting to share these little moments with you.</p>
+    <a class="pill" href="#memories">Take a little walk with me</a>
+  </div>
+  <div class="scroll">↓ &nbsp; our little collection of moments</div>
+</header>
+
+<section class="intro" id="memories">
+  <div class="kicker">A few moments, a lot of meaning</div>
+  <h2>Some days become<br>favourite memories.</h2>
+  <p>Not every beautiful thing needs a grand occasion. Sometimes it is just a smile, a quick picture, a familiar face beside you, or an ordinary day that feels a little more special because you were there.</p>
+</section>
+
+<section aria-label="Our photographs">
+  <div class="gallery-head"><div class="kicker">Saved in my heart</div><h2>Us, in little frames.</h2></div>
+  <div class="gallery">
+    <figure class="photo"><img src="images/our-first-smile.jpg" alt="A happy selfie together" loading="lazy"></figure>
+    <figure class="photo"><img src="images/city-lights.jpg" alt="A smiling selfie together at night" loading="lazy"></figure>
+    <figure class="photo"><img src="images/a-special-day.jpg" alt="A special day together" loading="lazy"></figure>
+    <figure class="photo"><img src="images/little-moments.jpg" alt="A close-up selfie together" loading="lazy"></figure>
+  </div>
+  <p class="memory-note">Four pictures. Countless feelings. And so many more memories waiting to happen.</p>
+</section>
+
+<section>
+  <div class="letter-wrap">
+    <div class="kicker">A note for you</div>
+    <h2>There is something<br>I want you to know.</h2>
+    <button class="reveal" id="openLetter" type="button" aria-expanded="false">Open your little letter ♡</button>
+    <div class="letter" id="letter">
+      <p>My favourite person,</p>
+      <p>As this year comes to an end, I just want to say thank you. Thank you for the smiles, the laughter, the conversations, the kindness, and all those little moments that have quietly found a place in my heart.</p>
+      <p>I don't know exactly what the new year has planned for us. But I hope it brings you peace when life gets loud, courage when things feel difficult, reasons to smile on ordinary days, and every bit of happiness you deserve.</p>
+      <p>May we make more memories, take more pictures, laugh at silly things, celebrate each other's wins, and keep being there through the everyday parts of life.</p>
+      <p>Whatever this year brings, I hope you never forget how special you are.</p>
+      <p class="signature">Here's to you, to us, and to a beautiful 2027. ♡</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="kicker">A new chapter begins</div>
+  <div class="year">2027</div>
+  <h2>May your year be<br>as lovely as your smile.</h2>
+  <p style="color:var(--muted);font-size:1.1rem;line-height:1.8">More happiness. More adventures.<br>More moments worth keeping.</p>
+  <button class="reveal" id="hearts" type="button">Send you a little happiness ✨</button>
+</section>
+</main>
+<footer>Made with love · Just for you · Happy New Year 2027</footer>
+<script>
+const letterButton=document.getElementById('openLetter');
+letterButton.addEventListener('click',()=>{
+  const letter=document.getElementById('letter');
+  const opened=letter.classList.toggle('show');
+  letterButton.textContent=opened?'Close your little letter ♡':'Open your little letter ♡';
+  letterButton.setAttribute('aria-expanded',String(opened));
+});
+function hearts(){
+  for(let i=0;i<18;i++){
+    const h=document.createElement('span');h.className='heart';h.textContent=['♡','✦','♥'][Math.floor(Math.random()*3)];
+    h.style.left=(Math.random()*100)+'vw';h.style.fontSize=(14+Math.random()*22)+'px';
+    h.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(h);
+    setTimeout(()=>h.remove(),8500);
+  }
+}
+document.getElementById('hearts').addEventListener('click',hearts);
+</script>
+</body>
+</html>
